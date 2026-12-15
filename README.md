@@ -1,0 +1,2 @@
+# DominiAI
+Intelligent Without Borders
